@@ -1,0 +1,18 @@
+{
+  "name": "LiveMix Lab — FOH Console & Ear Trainer",
+  "short_name": "LiveMix Lab",
+  "description": "Interactive Front-of-House Live Sound Mixing, Room Acoustics & Feedback Ear-Training Simulator",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
